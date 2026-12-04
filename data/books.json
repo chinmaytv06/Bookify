@@ -1,0 +1,64 @@
+[
+    {
+        "title":"Python Programming Beginner",
+        "price":700,
+        "image":"./images/Python basics.jpg",
+        "detailsurl":"https://amzn.in/d/0cxZ7mgJ",
+        "category":"technical"
+    },
+        {
+        "title":"Advance python programming",
+        "price":600,
+        "image":"./images/python Advance.jpg",
+        "detailsurl":"https://amzn.in/d/02Iu9",
+        "category":"technical"
+    },
+        {
+        "title":"HistoryBook",
+        "price":999,
+        "image":"./images/historyBook1.jpg",
+        "detailsurl":"https://amzn.in/",
+        "category":"history"
+    },
+    {
+        "title":"HistoryBook",
+        "price":990,
+        "image":"./images/historyBook2.png",
+        "detailsurl":"https://amzn.in/",
+        "category":"history"
+    },
+        {
+        "title":"Yoga",
+        "price":899,
+        "image":"./images/YogaBook1.jpg",
+        "detailsurl":"https://amzn.in/",
+        "category":"Yoga"
+    },
+    
+    {
+        "title":"Yoga",
+        "price":890,
+        "image":"./images/YogaBook2.jpg",
+        "detailsurl":"https://amzn.in/",
+        "category":"Yoga"
+    },
+        {
+        "title":"MoralStory",
+        "price":590,
+        "image":"./images/moralStories1.jpg",
+        "detailsurl":"https://amzn.in/",
+        "category":"MoralStory"
+    },
+    {
+        "title":"MoralStory",
+        "price":490,
+        "image":"./images/moralStories2.jpg",
+        "detailsurl":"https://amzn.in/",
+        "category":"MoralStory"
+    }
+    
+
+
+]
+
+

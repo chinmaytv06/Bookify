@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to bookify Enjoy reading books!!</title>
+    <link rel="stylesheet" href="SimpleStyle.css">
+    <script src="script/home.js?v=123" type="module" defer></script>
+
+
+
+</head>
+<body>
+    <header class="home-header">
+        <h1>Bookify</h1>
+        <p id="wlcUserid">Welcome,</p> 
+        <u><h3 alig="left"></h3></u>
+        <strong><mark>Limited Offer !!!</mark></strong><br>
+        <i>Very Useful Books</i>
+        <nav class="page-menue">
+            <a href="#">Home </a>
+            <a href="Login.html">LogOut </a>
+            <a href="#">Buy / Sell / Rent Books</a>
+    </nav>
+    </header>
+
+
+    
+    <main>
+        <input type="button" id="apibtn" value ="call API">
+        <h3>Avilable Books</h3>
+
+        <section class="Book-Sections">
+            <label for="categoryDropDown">Search Books By Category</label>
+            <select name="Books-catogory" id="categoryDropDown" class="select">
+                
+                <option  value="all" id="all">              All</option>
+                <option  value="technical" id="technical">  Technical</option>
+                <option  value="history" id="history">      History</option>
+                <option  value="Yoga" id="Yoga">            Yoga</option>
+                <option  value="MoralStory" id="MoralStory">Moral Story</option>
+            </select>
+            
+    
+    
+    <hr>
+    <div id ="divBooksContainer" class="divBooksContainer"></div>
+    
+<!--
+    <table title="Book info" >
+        <tr>
+            <td data-category = "technical">     
+                <img src="../images/Python basics.jpg" alt="Python Programming Beginner" width="290" hight ='400'>
+                    <p id = "book1" class="price">price:</p>
+                       <a href="https://amzn.in/d/0cxZ7mgJ"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+            <td data-category = "technical">   
+                <img src="../images/python Advance.jpg" alt="Advance python programming" width="300" hight ='400'>
+                    <p id = "book2" class="price">Price:</p>
+                        <a href="https://amzn.in/d/02Iu9RmI"> <button  title="More info" id="butn2">Click for more details</button></a>
+            </td>
+            <td data-category = "MoralStory">     
+                <img src="../images/moralStories1.jpg" alt="MomoralStories" width="290" hight ='400'>
+                    <p id = "book3" class="price">price:</p>
+                       <a href="https://amzn.in/d/"> <button title="More info" id="butn3"> Click for more details</button> 
+                        </a>     
+            </td>
+            <td data-category = "MoralStory">     
+                <img src="../images/moralStories2.jpg" alt="moralStories" width="290" hight ='400'>
+                    <p id = "book4" class="price">price:</p>
+                       <a href="https://amzn.in/"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+        </tr>
+        <tr>
+            <td data-category = "history">     
+                <img src="../images/historyBook1.jpg" alt="HistoryBook" width="290" hight ='400'>
+                    <p id = "book4" class="price">price:</p>
+                    <a href="https://amzn.in/"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+            <td data-category = "history">     
+                <img src="../images/historyBook2.png" alt="HistoryBook" width="290" hight ='400'>
+                    <p id = "book6" class="price">price:</p>
+                    <a href="https://amzn.in/"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+            <td data-category = "Yoga" >
+                <img src="../images/YogaBook1.jpg" alt="yogaBook" width="290" hight ='400'>
+                    <p id = "book7" class="price">price:</p>
+                    <a href="https://amzn.in/"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+            <td data-category = "Yoga">     
+                <img src="../images/YogaBook2.jpg" alt="Yogaook" width="290" hight ='400'>
+                    <p id = "book1" class="price">price:</p>
+                    <a href="https://amzn.in/"> <button title="More info" id="butn1"> Click for more details</button> 
+                        </a>     
+            </td>
+        </tr>
+    </table>
+-->
+    
+    </section>
+    </main>
+    <hr>
+    <footer>
+        <mark>Thanks for visiting us</mark><p></p>
+        <nav><a href="#">About Us</a>
+        </nav>
+
+        <form action="Rating And Riveiw">
+            <p>Give a Feedback here</p>
+
+            <select id="myedit" class="select">
+                <option value="Select Rating">Select Rating</option>
+                <option>1 star</option>
+                <option>2 Star</option>
+                <option>3 Star</option>
+                <option>4 Star</option>
+                <option>5 Star</option>
+            </select>
+            <br><br>
+            <!-- <input type="button" value="Submit"> -->
+            <button type="submit-2">Submit</button>
+        </form>
+    </footer>
+         <script> 
+        // window.onload=function(){
+        let price1 = 1700
+        let gst_price1 = 18/100 * price1
+        let totla_price1 = price1 + gst_price1
+        document.getElementById("book1").textContent= "price: " + totla_price1
+                
+        let price2 = 1513
+        let gst_price2 = 18/100 * price2
+        let total_price2 = price2 + gst_price2
+        document.getElementById("book2").textContent = "price: " + total_price2
+
+        let price3 = 600
+        let gst_price3 = 18/100 * price3
+        let total_price3 = price3 + gst_price3
+        document.getElementById("book3").textContent = "price: " + total_price3
+        // }
+    </script>
+
+</body>
+</html>
